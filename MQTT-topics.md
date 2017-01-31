@@ -1,8 +1,8 @@
 #MQTT Topics#
 [http://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices](http://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices)
 
-##onoff/+##
-Swtiches which can be on / off
+##onoff/# ##
+Swtiches which can be on / off, # - can be switch name.
 
 ```
 {
